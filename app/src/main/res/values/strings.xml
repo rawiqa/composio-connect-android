@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Composio Connect</string>
+    <string name="offline_title">Нет подключения к сети</string>
+    <string name="offline_subtitle">Проверьте интернет-соединение и повторите загрузку Composio Connect.</string>
+    <string name="retry_button">Повторить</string>
+</resources>
