@@ -212,14 +212,8 @@ class MainActivity : AppCompatActivity() {
         (oauthHosts + "composio.dev").any { host == it || host.endsWith(".$it") }
 
     private fun setupRefreshAndOffline() {
-        binding.swipeRefresh.setOnRefreshListener {
-            if (isNetworkAvailable()) {
-                binding.webView.reload()
-            } else {
-                binding.swipeRefresh.isRefreshing = false
-                binding.offlineContainer.visibility = View.VISIBLE
-            }
-        }
+        // Сайт прокручивает внутренний блок, поэтому свайп вниз ошибочно перезагружал страницу.
+        binding.swipeRefresh.isEnabled = false
 
         binding.retryButton.setOnClickListener {
             if (isNetworkAvailable()) {
