@@ -6,7 +6,7 @@ on:
     branches: [ main, master ]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-apk:
@@ -43,3 +43,10 @@ jobs:
           name: composio-connect-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      - name: Publish APK to Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk composio-connect.apk
+          gh release create "build-${{ github.run_number }}" composio-connect.apk --target "$GITHUB_SHA" --title "Composio Connect, сборка ${{ github.run_number }}" --notes "Тестовый APK"
