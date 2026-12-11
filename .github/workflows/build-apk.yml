@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [ main, master ]
+    paths-ignore: [ '**.md' ]
 
 permissions:
   contents: write
@@ -49,4 +50,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk composio-connect.apk
-          gh release create "build-${{ github.run_number }}" composio-connect.apk --target "$GITHUB_SHA" --title "Composio Connect, сборка ${{ github.run_number }}" --notes "Тестовый APK"
+          gh release create "build-${{ github.run_number }}" composio-connect.apk --target "$GITHUB_SHA" --title "Composio Connect, сборка ${{ github.run_number }}" --notes "Неофициальное приложение, не связано с компанией Composio. Тестовая сборка."

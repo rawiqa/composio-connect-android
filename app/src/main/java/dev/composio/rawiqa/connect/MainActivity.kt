@@ -31,7 +31,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private var fileUploadCallback: ValueCallback<Array<Uri>>? = null
 
-    private val startUrl = "https://dashboard.composio.dev/rawiqa_workspace/~/connect"
+    private val startUrl = "https://dashboard.composio.dev/~/org/connect/apps"
     private val primaryHost = "dashboard.composio.dev"
 
     private val oauthHosts = setOf(

@@ -1,25 +1,18 @@
-# Composio Connect — Android APK Project
+# Connect для Android (неофициальное приложение)
 
-Готовый Android-проект (Kotlin + WebView + OAuth Custom Tabs) для сайта:
-**https://dashboard.composio.dev/rawiqa_workspace/~/connect**
+## [⬇️ Скачать APK](https://github.com/rawiqa/composio-connect-android/releases/latest/download/composio-connect.apk)
 
-- Application ID: `dev.composio.rawiqa.connect`
-- Версия: `1.0.0` (code `1`)
-- Min SDK: `Android 24` · Target SDK: `35`
+Простая WebView-обёртка над сайтом https://dashboard.composio.dev.
+**Это любительский проект. Он не связан с компанией Composio и не одобрен ею.**
 
-## Вариант 1: Получить APK без установки Android Studio (GitHub Actions)
+## Установка
 
-1. Загрузите файлы этого архива в новый репозиторий на GitHub.
-2. Откройте вкладку **Actions** -> **Build Android APK** -> **Run workflow**.
-3. Через ~2 минуты скачайте готовый `app-debug.apk` из раздела **Artifacts** и установите на телефон.
+1. Скачайте APK по ссылке выше на телефон (Android 7.0 и новее).
+2. Откройте файл и разрешите установку из этого источника.
+3. Войдите в свой аккаунт Composio.
 
-## Вариант 2: Собрать APK локально
+Это тестовая сборка: перед установкой новой версии может понадобиться удалить старую.
 
-Откройте папку в **Android Studio** и выберите **Build > Build Bundle(s) / APK(s) > Build APK(s)**, либо выполните в терминале (при установленных JDK 17 и Android SDK):
+## Сборка
 
-```bash
-gradle assembleDebug
-```
-
-Готовый файл появится по пути:
-`app/build/outputs/apk/debug/app-debug.apk`
+GitHub Actions собирает APK и публикует его в Releases после изменений в коде.
